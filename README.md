@@ -1,4 +1,4 @@
-# Hi there, I'm Nour Mohamed Sobh 👋
+# Hi there, I'm Nour Mohamed👋
 
 **Computer Science & Engineering Student** at **The German University in Cairo (GUC)** | Full-Stack Development, DevOps & Networking
 
