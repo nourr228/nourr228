@@ -1,8 +1,8 @@
 # Hi there, I'm Nour Mohamed Sobh 👋
 
-**Computer Science & Engineering Student** at **The German University in Cairo (GUC)** | Full-Stack Developer & Problem Solver
+**Computer Science & Engineering Student** at **The German University in Cairo (GUC)** | Full-Stack Development, DevOps & Networking
 
-I enjoy building practical software, designing clean architectures, and continuously expanding my skills across full-stack web development, databases, and systems engineering.
+I enjoy building practical software, designing clean architectures, and continuously expanding my skills across full-stack web development, DevOps, networking, databases, and systems engineering.
 
 ---
 
@@ -10,7 +10,8 @@ I enjoy building practical software, designing clean architectures, and continuo
 - 🎓 Pursuing a B.Sc. in **Computer Science and Engineering** at **The German University in Cairo (GUC)** (2023 – 2028)
 - 💼 Former **Web Development Intern** at **Cloud4Rain (C4R)** & **Junior Teaching Assistant** at **GUC**
 - 🌱 Currently building a full-stack **University Scheduling System with Advising Workflow** (MERN, Socket.IO, OAuth & AI features)
-- 🤝 Passionate about clean code, software architecture, and collaborative Agile development
+- 🌐 Passionate about **DevOps** and **Networking**, alongside full-stack engineering and systems design
+- 🤝 Focused on clean code, software architecture, and collaborative Agile development
 
 ---
 
@@ -39,7 +40,7 @@ I enjoy building practical software, designing clean architectures, and continuo
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Design & Architecture:** OOP · EERD · Design Patterns · Clean Code Practices
+**Design, Architecture & Tracks:** OOP · EERD · Design Patterns · Clean Code Practices · DevOps · Networking
 
 ---
 
